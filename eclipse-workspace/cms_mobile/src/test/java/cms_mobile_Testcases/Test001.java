@@ -8,5 +8,8 @@ public class Test001 extends BaseTest {
     @Test
     public void launchTest() {
         System.out.println("App Launched Successfully");
+        System.out.println("App Launched Successfully");
+        System.out.println("App Launched Successfully");
+        
     }
 }
